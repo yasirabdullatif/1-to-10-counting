@@ -1,0 +1,147 @@
+#one{
+    height: 200px;
+    width: 10px;
+    border-left:2px solid black;
+
+}
+#two-i{
+    height: 200px;
+    width: 200px;
+    border:2px solid black;
+    border-left: none;
+
+}
+#two-ii{
+    height: 200px;
+    width: 200px;
+    border:2px solid black;
+    border-right: none;
+
+}
+#three-i{
+    height: 200px;
+    width: 200px;
+    border:2px solid black;
+    border-left: none;
+
+}
+#three-ii{
+    height: 200px;
+    width: 200px;
+    border:2px solid black;
+    border-left: none;
+
+}
+#four-i{
+    height: 200px;
+    width: 200px;
+    border:2px solid black;
+    border-top: none;
+
+}
+#four-ii{
+    height: 200px;
+    width: 200px;
+    border-right:2px solid black;
+    
+
+}
+
+
+#five-i{
+    height: 200px;
+    width: 200px;
+    border:2px solid black;
+    border-right: none;
+
+}
+#five-ii{
+    height: 200px;
+    width: 200px;
+    border:2px solid black;
+    border-left: none;
+
+}
+
+
+#six-i{
+    height: 200px;
+    width: 200px;
+    border-left:2px solid black;
+    border-top:2px solid black;
+    
+
+}
+#six-ii{
+    height: 200px;
+    width: 200px;
+    border:2px solid black;
+    
+
+}
+
+#seven-i{
+    height: 200px;
+    width: 200px;
+    border-top:2px solid black;
+    border-right:2px solid black;
+
+    
+
+}#seven-ii{
+    height: 200px;
+    width: 200px;
+    border-right:2px solid black;
+    
+
+}
+
+
+.eight{
+    height: 200px;
+    width: 200px;
+    border:2px solid black;
+}
+
+#nine-i{
+   height: 200px;
+    width: 200px;
+    border:2px solid black;
+    
+
+}
+#nine-ii{
+    
+    height: 200px;
+    width: 200px;
+    border-right:2px solid black;
+    border-top:2px solid black;
+    
+
+}
+
+#main-ten{
+    display: flex;
+    justify-content: center;
+    background-color: aquamarine;
+    
+
+}
+
+#ten-i{
+
+    height: 200px;
+    width: 200px;
+    border-right:  2px solid black;
+    margin-right: 10px;
+    
+}
+#ten-ii{
+
+    height: 200px;
+    width: 150px;
+    border: 2px solid black;
+    
+}
+  
+
